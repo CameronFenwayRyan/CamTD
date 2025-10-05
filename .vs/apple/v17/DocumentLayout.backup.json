@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|c:\\users\\camry\\downloads\\unity projects\\apple\\assets\\interfaces\\itower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|solutionrelative:assets\\interfaces\\itower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|c:\\users\\camry\\downloads\\unity projects\\apple\\assets\\abstract\\baseshooter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|solutionrelative:assets\\abstract\\baseshooter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\assets\\abstract\\baseprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|solutionrelative:assets\\abstract\\baseprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\assets\\misc scripts\\standardprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|solutionrelative:assets\\misc scripts\\standardprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\assets\\interfaces\\idamageable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|solutionrelative:assets\\interfaces\\idamageable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\assets\\interfaces\\iprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|solutionrelative:assets\\interfaces\\iprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\assets\\interfaces\\ielementsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4199802-F999-390A-4F12-DE729A6E51FF}|Assembly-CSharp.csproj|solutionrelative:assets\\interfaces\\ielementsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ITower.cs",
+              "DocumentMoniker": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\ITower.cs",
+              "RelativeDocumentMoniker": "Assets\\Interfaces\\ITower.cs",
+              "ToolTip": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\ITower.cs",
+              "RelativeToolTip": "Assets\\Interfaces\\ITower.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T17:19:26.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDamageable.cs",
+              "DocumentMoniker": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\IDamageable.cs",
+              "RelativeDocumentMoniker": "Assets\\Interfaces\\IDamageable.cs",
+              "ToolTip": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\IDamageable.cs",
+              "RelativeToolTip": "Assets\\Interfaces\\IDamageable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:52:13.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StandardProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Misc Scripts\\StandardProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Misc Scripts\\StandardProjectile.cs",
+              "ToolTip": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Misc Scripts\\StandardProjectile.cs",
+              "RelativeToolTip": "Assets\\Misc Scripts\\StandardProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:48:17.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\IProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Interfaces\\IProjectile.cs",
+              "ToolTip": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\IProjectile.cs",
+              "RelativeToolTip": "Assets\\Interfaces\\IProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T01:42:32.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Abstract\\BaseProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Abstract\\BaseProjectile.cs",
+              "ToolTip": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Abstract\\BaseProjectile.cs",
+              "RelativeToolTip": "Assets\\Abstract\\BaseProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:21:43.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseShooter.cs",
+              "DocumentMoniker": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Abstract\\BaseShooter.cs",
+              "RelativeDocumentMoniker": "Assets\\Abstract\\BaseShooter.cs",
+              "ToolTip": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Abstract\\BaseShooter.cs",
+              "RelativeToolTip": "Assets\\Abstract\\BaseShooter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:42:13.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IElementSource.cs",
+              "DocumentMoniker": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\IElementSource.cs",
+              "RelativeDocumentMoniker": "Assets\\Interfaces\\IElementSource.cs",
+              "ToolTip": "C:\\Users\\camry\\Downloads\\Unity Projects\\apple\\Assets\\Interfaces\\IElementSource.cs",
+              "RelativeToolTip": "Assets\\Interfaces\\IElementSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T01:44:36.887Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
