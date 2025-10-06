@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Instance template="TD" style="height: 450px; width: 350px;">
+        <AttributeOverrides element-name="Button" text="Pea Shooter" />
+        <ui:Button text="Zombie" name="Zombie" style="width: 100px; height: 100px; position: absolute; top: 338px; left: 233px; align-content: auto; justify-content: flex-start; align-items: auto;" />
+    </ui:Instance>
+</ui:UXML>

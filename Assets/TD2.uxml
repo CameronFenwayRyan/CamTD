@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; flex-direction: row; justify-content: space-around; align-items: flex-start; bottom: -400px; padding-left: 55px; padding-right: 55px; padding-top: 0;">
+        <ui:Button text="Button" name="Button" />
+        <ui:Button text="Zombie&#10;" name="Zombie" />
+        <ui:Button text="Stump&#10;" name="Stump" />
+    </ui:VisualElement>
+</ui:UXML>
